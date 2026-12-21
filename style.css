@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: Roboto, sans-serif;
+  line-height: 1.5;
+  word-break: keep-all;
+  padding: 4vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  line-height: 0.85;
+}
+
+.subtitle {
+  font-family: Courier;
+  font-size: 13px;
+  letter-spacing: 8px;
+  word-spacing: 6px;
+  text-transform: uppercase;
+  margin-top: 15px;
+  margin-bottom: 40px;
+  opacity: 0.7;
+}
+
+.song-wall {
+  list-style: none;
+  display: grid;
+  gap: 20px;
+  flex: 1;
+}
+
+.song {
+  border: 1px solid #ffffff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.song-number {
+  font-family: Courier;
+  font-size: 12px;
+  letter-spacing: 3px;
+  opacity: 0.5;
+}
+
+.song p {
+  font-size: 10px;
+  font-weight: 300;
+  opacity: 0.75;
+  letter-spacing: 0.5px;
+}
+
+.song1 {
+  grid-row: span 1;
+  font-family: serif;
+}
+.song1 strong {
+  font-size: 32px;
+  text-decoration: underline;
+  margin-top: 1px;
+}
+.song1 .song-number {
+  text-align: right; 
+}
+
+.song2 {
+  writing-mode: vertical-rl;
+  text-align: right;
+  letter-spacing: 2px;
+}
+.song2 strong {
+  font-size: 1.25rem;
+  margin-top: 0;
+  margin-left: 10px;
+  display: block;
+}
+.song2 .song-number {
+  text-align: botton; 
+}
+
+.song3 {
+  grid-column: span 2;
+  border-width: 2px;
+}
+.song3 strong {
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  display: block;
+  margin-top: 10px;
+}
+
+.song4 {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.song4 strong {
+  font-size: 1.25rem;
+  transform: rotate(-3deg);
+  display: inline-block;
+  border: 1px dashed #ffffff;
+  padding: 5px 10px;
+  margin-top: 10px;
+}
+
+.song5 {
+  font-family: "Courier New", Courier, monospace;
+}
+.song5 strong {
+  font-size: 1.25rem;
+  word-spacing: 10px;
+  letter-spacing: -1px;
+  display: block;
+  margin-top: 10px;
+}
+
+.song6 {
+  text-transform: uppercase;
+}
+.song6 strong {
+  font-size: 1.25rem;
+  font-weight: 900;
+  letter-spacing: -2px;
+  display: block;
+  margin-top: 10px;
+}
+
+.song7 {
+  text-align: right;
+}
+.song7 strong {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  font-style: italic;
+  display: block;
+  margin-top: 10px;
+}
+
+.song8 {
+  grid-column: span 2;
+  grid-row: span 2;
+  border: 3px solid #ffffff;
+  padding: 30px;
+}
+.song8 strong {
+  font-size: 2.2rem;
+  letter-spacing: -1px;
+  display: block;
+  margin-top: 15px;
+}
+.song8 p {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.song9 {
+  font-family: Courier, monospace;
+  transform: rotate(2deg);
+}
+.song9 strong {
+  font-size: 1.25rem;
+  display: block;
+  margin-top: 10px;
+}
+
+.song10 {
+  grid-column: span 2;
+  text-align: right;
+  border-width: 2px;
+}
+.song10 strong {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  display: block;
+  margin-top: 10px;
+}
+
+
+footer {
+  margin-top: 50px;
+  padding-top: 25px;
+  border-top: 1px solid #ffffff;
+  text-align: center;
+  font-family: Courier;
+  font-size: 0.75rem;
+  letter-spacing: 10px;
+  opacity: 0.5;
+}
